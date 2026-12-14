@@ -15,6 +15,8 @@ Ward-Beck Systems M605A, 1987|20. Wiki page: [M605A on WBSps.ca](https://wardbec
 
 **On the WBSps forum (2006|39 - 2014|47):** [7 topics](FORUM.md): what owners and technicians said about it.
 
+**For sale:** [1 listing](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
+
 ## Specifications
 
 From the technical data sheet: [1987 - M605A - Audio DA.pdf](MANUALS/1987%20-%20M605A%20-%20Audio%20DA.pdf) page 5 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
